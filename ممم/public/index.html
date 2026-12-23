@@ -1,0 +1,136 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#080914">
+<title>515 | منصتك التعليمية</title>
+<style>
+:root{--bg:#080914;--panel:#111326;--panel2:#171a31;--line:#303456;--txt:#f4f2ff;--muted:#aaa9c4;--pink:#d946ef;--blue:#38a5ff;--gold:#f3d27a}
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at 12% 15%,#241039 0,transparent 34%),radial-gradient(ellipse at 90% 22%,#0b2444 0,transparent 34%),var(--bg);color:var(--txt);font-family:Tahoma,Arial,sans-serif;min-height:100vh}
+a{color:inherit}button,input,textarea,select{font:inherit}button{cursor:pointer}
+header{position:sticky;top:0;z-index:5;background:#090a18ed;backdrop-filter:blur(14px);border-bottom:1px solid #272b4d}
+.nav{max-width:1180px;margin:auto;padding:13px 20px;display:flex;align-items:center;justify-content:space-between;gap:14px}.brand{font-size:25px;font-weight:900;letter-spacing:2px;text-shadow:0 0 18px #a855f7}
+nav{display:flex;gap:8px;flex-wrap:wrap}nav button,.ghost{background:transparent;border:1px solid transparent;color:#dcdaf0;border-radius:12px;padding:9px 13px}nav button:hover,nav button.active{border-color:#a832d7;background:#21132f}
+.wrap{max-width:1180px;margin:auto;padding:26px 20px 45px}.hero{text-align:center;padding:26px 0 24px}.logo{width:174px;height:174px;object-fit:cover;border-radius:50%;border:2px solid #8b5cf6;box-shadow:0 0 25px #a21caf,0 0 45px #2563eb55}
+.hero h1{font-size:clamp(42px,7vw,68px);margin:10px 0 4px;letter-spacing:3px;text-shadow:0 0 20px #b832ed}.hero .sub{color:var(--muted);margin:7px 0 14px}
+.credit{line-height:1.9;color:#c8c5df}.credit strong{display:block;color:#e879f9;font-size:20px}
+.whatsapp{display:inline-flex;align-items:center;gap:10px;margin-top:10px;padding:11px 23px;border:1px solid #d946ef;border-radius:30px;text-decoration:none;background:#170f28;box-shadow:0 0 18px #a21caf55;font-weight:800}.whatsapp:hover{background:#2a1741}
+.cards{display:grid;grid-template-columns:repeat(4,1fr);gap:13px;margin:20px 0 26px}.tile{background:linear-gradient(145deg,#171329,#0d172b);border:1px solid #6b2d91;border-radius:18px;padding:21px 14px;text-align:center;cursor:pointer;transition:.2s;min-height:145px}.tile:nth-child(even){border-color:#1766a9}.tile:hover{transform:translateY(-3px);box-shadow:0 8px 26px #7c3aed25}.tile .ico{font-size:32px;color:#d946ef}.tile:nth-child(even) .ico{color:#55baff}.tile h3{margin:9px 0 5px;font-size:18px}.tile p{margin:0;color:var(--muted);font-size:13px}
+.section{background:#0e1224e8;border:1px solid #37345e;border-radius:20px;padding:20px;margin:17px 0;box-shadow:0 8px 30px #0003}.section h2{margin:0 0 15px;font-size:23px}.sectionhead{display:flex;justify-content:space-between;align-items:center;gap:10px}.count{color:var(--muted);font-size:12px}
+.list{display:grid;gap:9px}.entry{display:flex;align-items:center;gap:12px;padding:13px 14px;background:#151a30;border:1px solid #292f52;border-radius:12px}.entry .entrytext{flex:1;min-width:0}.entry strong{display:block;overflow-wrap:anywhere}.entry small{display:block;color:var(--muted);margin-top:4px}.entry a{color:#c4b5fd;text-decoration:none;border:1px solid #60418c;border-radius:9px;padding:8px 11px;white-space:nowrap}.empty{padding:22px;text-align:center;color:var(--muted);border:1px dashed #454567;border-radius:12px}
+.aboutgrid{display:grid;grid-template-columns:1fr 1fr;gap:14px}.aboutcard{padding:18px;border-radius:16px;background:linear-gradient(145deg,#19132b,#101a2d);border:1px solid #7430a1;line-height:1.9}.aboutcard:nth-child(2){border-color:#1d72b5}.aboutcard h3{margin:0 0 9px}.aboutcard p{margin:0;color:#dedbed}.aboutcard a{color:#d8b4fe}
+footer{text-align:center;color:var(--muted);padding:25px 10px;border-top:1px solid #252944;margin-top:28px}footer strong{color:#e879f9}
+.adminfab{position:fixed;bottom:18px;left:18px;z-index:7;border:1px solid #8546b5;background:#1a1030;color:#fff;border-radius:50px;padding:12px 17px;box-shadow:0 0 20px #9333ea55}
+.modal{position:fixed;inset:0;background:#02030bdc;z-index:10;display:none;align-items:center;justify-content:center;padding:16px}.modal.show{display:flex}.dialog{width:min(680px,100%);max-height:90vh;overflow:auto;background:#111326;border:1px solid #7741a0;border-radius:19px;padding:20px;box-shadow:0 0 40px #000}.dialog h2{margin-top:0}.field{margin:11px 0}.field label{display:block;color:#c7c4dc;font-size:13px;margin-bottom:6px}.field input,.field textarea,.field select{width:100%;background:#090d1c;color:#fff;border:1px solid #3a3c5c;border-radius:10px;padding:11px}.field textarea{min-height:75px;resize:vertical}.actions{display:flex;gap:8px;flex-wrap:wrap;margin-top:14px}.btn{border:1px solid #69418e;background:#241538;color:white;border-radius:10px;padding:10px 15px}.btn.primary{background:linear-gradient(90deg,#a21caf,#2563eb);border:0}.btn.danger{border-color:#9f333d;background:#35151d}.btn.muted{background:#171b30;border-color:#383d5d}
+.adminitems{display:grid;gap:7px;margin-top:15px}.adminrow{display:flex;align-items:center;gap:8px;padding:9px;background:#0b1020;border-radius:9px}.adminrow span{flex:1;overflow-wrap:anywhere;font-size:13px}.adminrow button{padding:6px 9px;font-size:12px}
+.notice{color:#f5d58c;background:#2b2314;border:1px solid #725a27;border-radius:10px;padding:11px;font-size:12px;line-height:1.7;margin-top:12px}
+.hidden{display:none!important}
+@media(max-width:800px){.cards{grid-template-columns:repeat(2,1fr)}.nav{align-items:flex-start;flex-direction:column}.aboutgrid{grid-template-columns:1fr}}
+@media(max-width:450px){.wrap{padding:18px 12px 35px}.logo{width:145px;height:145px}.tile{min-height:130px;padding:16px 9px}.tile h3{font-size:16px}.section{padding:15px}.entry{align-items:flex-start;flex-wrap:wrap}.entry a{margin-right:auto}}
+</style>
+</head>
+<body>
+<header><div class="nav"><div class="brand">515</div><nav>
+<button class="active" data-target="home">الرئيسية</button><button data-target="summaries">الملخصات</button><button data-target="tests">الاختبارات</button><button data-target="links">الروابط</button><button data-target="news">الأخبار</button><button data-target="about">من نحن؟</button>
+</nav></div></header>
+<main class="wrap" id="home">
+<section class="hero">
+<img class="logo" src="logo.webp" alt="شعار 515">
+<h1>515</h1><div class="sub">منصتك التعليمية — كل ما تحتاجه في مكان واحد</div>
+<div class="credit">تم تطويره من قبل الطالب<strong>عبدالله الخوالدة</strong></div>
+<a class="whatsapp" href="https://wa.me/962778078764?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D8%8C%20%D8%A3%D8%B1%D9%8A%D8%AF%20%D8%A7%D9%84%D8%AA%D9%88%D8%A7%D8%B5%D9%84%20%D9%85%D8%B9%D9%83" target="_blank" rel="noopener">◉ تواصل عبر واتساب 0778078764</a>
+</section>
+<section class="cards">
+<div class="tile" data-target="summaries"><div class="ico">▤</div><h3>الملخصات</h3><p>ملخصات وملاحظات أهم المواد</p></div>
+<div class="tile" data-target="tests"><div class="ico">☑</div><h3>الاختبارات</h3><p>اختبارات تحاكي اختبار المادة</p></div>
+<div class="tile" data-target="links"><div class="ico">↗</div><h3>روابط مفيدة</h3><p>مواقع وأدوات تساعدك بالدراسة</p></div>
+<div class="tile" data-target="news"><div class="ico">♢</div><h3>الأخبار المهمة</h3><p>آخر الأخبار والتحديثات والإعلانات</p></div>
+</section>
+<section class="section" id="news"><div class="sectionhead"><h2>✦ الأخبار المهمة</h2><span class="count" id="newsCount"></span></div><div class="list" id="newsList"></div></section>
+<section class="section" id="summaries"><div class="sectionhead"><h2>▤ الملخصات والملفات</h2><span class="count" id="summariesCount"></span></div><div class="list" id="summariesList"></div></section>
+<section class="section" id="tests"><div class="sectionhead"><h2>☑ الاختبارات</h2><span class="count" id="testsCount"></span></div><div class="list" id="testsList"></div></section>
+<section class="section" id="links"><div class="sectionhead"><h2>↗ روابط مفيدة</h2><span class="count" id="linksCount"></span></div><div class="list" id="linksList"></div></section>
+<section class="section" id="about"><h2>ⓘ من نحن؟</h2><div class="aboutgrid">
+<div class="aboutcard"><h3>عن مطوّر المنصة</h3><p>أنا الطالب: <b style="color:#e879f9">عبدالله عبدالنور الخوالدة</b><br>بوفرلكم هاي المنصة لي بحط فيها الأخبار وأهم أشياء المواد أو ملخصاتها أو اختبارات تحاكي اختبار المادة، عشان ما تتوتروا وتجاوبوا بكل أريحية وسرعة.</p></div>
+<div class="aboutcard"><h3>من هم 515store؟</h3><p>هي منصة شحن تم تطويرها من قبل عبدالله الخوالدة، وهي من أقوى منصات ومواقع شحن الألعاب والتطبيقات بأفضل الأسعار.<br>حسابهم على إنستغرام: <a href="https://www.instagram.com/7e.u5?jplx=b2JjcjVyYmd0OHBs" target="_blank" rel="noopener">515store على Instagram</a></p></div>
+</div></section>
+<footer><strong>515</strong><br>تم تطويره من قبل الطالب عبدالله الخوالدة<br><a class="whatsapp" style="margin-top:9px" href="https://wa.me/962778078764" target="_blank" rel="noopener">واتساب: 0778078764</a><br><small>© 2026 جميع الحقوق محفوظة</small></footer>
+</main>
+<button class="adminfab" id="adminOpen">⚙ لوحة التحكم</button>
+<div class="modal" id="adminModal"><div class="dialog">
+<div class="sectionhead"><h2>لوحة تحكم 515</h2><button class="btn muted" id="closeAdmin">إغلاق ✕</button></div>
+<div id="loginPanel">
+<p style="color:var(--muted);font-size:13px">لوحة الإدارة محمية. أدخل كلمة مرور الإدارة.</p>
+<div class="field"><label>كلمة المرور</label><input id="adminCode" type="password" autocomplete="current-password" placeholder="أدخل كلمة المرور"></div>
+<div id="loginError" style="color:#ff8b9b;font-size:13px"></div>
+<div class="actions"><button class="btn primary" id="adminLogin">دخول الإدارة</button><button class="btn muted" id="forgotPassword">نسيت كلمة المرور؟</button></div>
+<div id="resetPanel" class="hidden" style="border-top:1px solid var(--line);margin-top:16px;padding-top:14px">
+<p style="font-size:13px;color:var(--muted)">سنرسل رمز تحقق إلى بريد الإدارة المسجل.</p>
+<div class="actions"><button class="btn muted" id="sendResetCode">إرسال رمز التحقق</button></div>
+<div class="field"><label>رمز التحقق (6 أرقام)</label><input id="resetCode" inputmode="numeric" maxlength="6" placeholder="000000"></div>
+<div class="field"><label>كلمة المرور الجديدة (10 أحرف على الأقل)</label><input id="newPassword" type="password" autocomplete="new-password" placeholder="كلمة مرور جديدة"></div>
+<div id="resetMessage" style="font-size:13px;color:var(--muted)"></div>
+<div class="actions"><button class="btn primary" id="saveNewPassword">تغيير كلمة المرور</button></div>
+</div>
+</div>
+<div id="editorPanel" class="hidden">
+<p style="color:var(--muted);font-size:13px">أضف الأخبار والملخصات والاختبارات والروابط، وعدّلها أو احذفها.</p>
+<div class="field"><label>نوع المحتوى</label><select id="kind"><option value="news">خبر مهم</option><option value="summaries">ملخص أو ملف</option><option value="tests">اختبار</option><option value="links">رابط مفيد</option></select></div>
+<div class="field"><label>العنوان</label><input id="title" placeholder="مثال: ملخص قواعد البيانات"></div>
+<div class="field"><label>وصف مختصر (اختياري)</label><textarea id="desc" placeholder="اكتب تفاصيل بسيطة..."></textarea></div>
+<div class="field"><label>رابط الملف أو الاختبار أو الموقع</label><input id="url" type="url" placeholder="https://..."></div>
+<div class="actions"><button class="btn primary" id="saveItem">إضافة المحتوى</button><button class="btn muted" id="cancelEdit">إلغاء التعديل</button></div>
+<div class="notice">المحتوى يُحفظ على الخادم ويظهر لجميع الزوار. لا تشارك رمز الإدارة مع الطلاب.</div>
+<h3 style="margin-top:20px">المحتوى الحالي</h3><div class="adminitems" id="adminItems"></div>
+<div class="actions"><button class="btn muted" id="adminLogout">تسجيل خروج الأدمن</button></div>
+</div></div></div>
+<script>
+const keys=['news','summaries','tests','links'];
+let data={news:[],summaries:[],tests:[],links:[]}, editing=null, authenticated=false;
+const $=id=>document.getElementById(id);
+const api=async(method='GET',body=null)=>{
+ const r=await fetch('/.netlify/functions/api',{method,headers:body?{'Content-Type':'application/json'}:{},body:body?JSON.stringify(body):undefined,credentials:'same-origin'});
+ const j=await r.json().catch(()=>({error:'تعذر قراءة استجابة الخادم'}));
+ if(!r.ok)throw new Error(j.error||'حدث خطأ');
+ return j;
+};
+function esc(s){return String(s||'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))}
+function validUrl(s){try{let u=new URL(s);return ['http:','https:'].includes(u.protocol)}catch(e){return false}}
+function render(){
+ keys.forEach(k=>{
+  $(k+'Count').textContent=data[k].length+' عناصر';
+  const el=$(k+'List');
+  if(!data[k].length){el.innerHTML='<div class="empty">لا يوجد محتوى مضاف حاليًا.</div>';return}
+  el.innerHTML=data[k].map(item=>`<div class="entry"><div class="entrytext"><strong>${esc(item.title)}</strong>${item.desc?`<small>${esc(item.desc)}</small>`:''}</div>${item.url&&validUrl(item.url)?`<a href="${esc(item.url)}" target="_blank" rel="noopener">فتح ↗</a>`:''}</div>`).join('');
+ });
+ if(authenticated)renderAdmin();
+}
+function renderAdmin(){
+ $('adminItems').innerHTML=keys.flatMap(k=>data[k].map(it=>`<div class="adminrow"><span><b>${esc(it.title)}</b> — ${({news:'خبر',summaries:'ملخص',tests:'اختبار',links:'رابط'})[k]}</span><button class="btn muted" data-edit="${k}:${it.id}">تعديل</button><button class="btn danger" data-delete="${k}:${it.id}">حذف</button></div>`)).join('')||'<div class="empty">لم تضف محتوى بعد.</div>';
+}
+function clearForm(){editing=null;$('title').value='';$('desc').value='';$('url').value='';$('saveItem').textContent='إضافة المحتوى'}
+async function load(){try{const r=await api();data=r.data||data;render()}catch(e){console.error(e);}}
+$('adminOpen').onclick=async()=>{$('adminModal').classList.add('show');if(!authenticated){$('loginPanel').classList.remove('hidden');$('editorPanel').classList.add('hidden')}else{$('loginPanel').classList.add('hidden');$('editorPanel').classList.remove('hidden');await load()}};
+$('adminLogin').onclick=async()=>{try{await api('POST',{action:'login',code:$('adminCode').value});authenticated=true;$('loginError').textContent='';$('loginPanel').classList.add('hidden');$('editorPanel').classList.remove('hidden');$('adminCode').value='';await load()}catch(e){$('loginError').textContent=e.message}};
+$('forgotPassword').onclick=()=>$('resetPanel').classList.toggle('hidden');
+$('sendResetCode').onclick=async()=>{const m=$('resetMessage');m.textContent='جارٍ إرسال الرمز...';try{const r=await api('POST',{action:'request_reset'});m.textContent=r.message||'تم إرسال الرمز.'}catch(e){m.textContent=e.message}};
+$('saveNewPassword').onclick=async()=>{const m=$('resetMessage');m.textContent='جارٍ تغيير كلمة المرور...';try{const r=await api('POST',{action:'reset_password',code:$('resetCode').value,password:$('newPassword').value});m.textContent=r.message+' يمكنك تسجيل الدخول الآن.';$('adminCode').value=$('newPassword').value;$('newPassword').value='';$('resetCode').value=''}catch(e){m.textContent=e.message}};
+$('adminLogout').onclick=async()=>{try{await api('POST',{action:'logout'})}catch(e){}authenticated=false;$('editorPanel').classList.add('hidden');$('loginPanel').classList.remove('hidden')};
+$('saveItem').onclick=async()=>{
+ const kind=$('kind').value,title=$('title').value.trim(),desc=$('desc').value.trim(),url=$('url').value.trim();
+ if(!title){alert('اكتب عنوان المحتوى أولًا.');return}
+ if(url&&!validUrl(url)){alert('تأكد أن الرابط يبدأ بـ https:// أو http://');return}
+ try{await api('POST',{action:'save',item:{id:editing?.id,kind,title,desc,url}});clearForm();await load()}catch(e){alert(e.message)}
+};
+$('cancelEdit').onclick=clearForm;
+$('adminItems').onclick=async e=>{
+ const edit=e.target.closest('[data-edit]'),del=e.target.closest('[data-delete]');
+ if(edit){const [k,id]=edit.dataset.edit.split(':');const it=data[k].find(x=>x.id===id);if(!it)return;editing={id};$('kind').value=k;$('title').value=it.title;$('desc').value=it.desc||'';$('url').value=it.url||'';$('saveItem').textContent='حفظ التعديل';$('title').focus()}
+ if(del){const [k,id]=del.dataset.delete.split(':');if(confirm('هل تريد حذف هذا المحتوى؟')){try{await api('POST',{action:'delete',kind:k,id});await load()}catch(e){alert(e.message)}}}
+};
+$('closeAdmin').onclick=()=>$('adminModal').classList.remove('show');
+$('adminModal').onclick=e=>{if(e.target===$('adminModal'))$('adminModal').classList.remove('show')};
+document.querySelectorAll('[data-target]').forEach(b=>b.addEventListener('click',()=>{document.querySelectorAll('nav button').forEach(n=>n.classList.toggle('active',n.dataset.target===b.dataset.target));document.getElementById(b.dataset.target).scrollIntoView({behavior:'smooth',block:'start'})}));
+load();
+</script>
+</body></html>
